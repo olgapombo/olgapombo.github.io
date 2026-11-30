@@ -92,13 +92,13 @@ She was  awarded  the Honorary membersip of the “International Association for
 
 ### Fellowships and research stays abroad
 
-PPhD and Sabbatical Fellowships
+PhD and Sabbatical Fellowships
 * 1989 – 1992 – PhD fellowship, National Institute of Scientific Research (JNIC)
 * 1990–1991 – PhD research stay at the *Centre de Recherche Épistémologie Appliquée – CREA* (with Daniel Andler), University of Paris, France, (JNIC)
 * 1991–1992 – PhD research stay, *Philosophy Institute. University of Leuven* (with Herman De Dijn), Leuven, Belgium, (JNIC)
 * 2004–2005 – Sabbatical fellowship *Zentrum für Literaturforshung* (with Sigrid Weigel), Foundation for Science and Technology (FCT), Berlin, Germany.
 
-**Long-Term Fellowships**
+Long-Term Fellowships
 * 1989 - Research Fellow, *Philosophy Institut Hannover University* (invited by Manfred Walter), Germany (November)
 * 1995 - Research Fellow, *Institute for Advanced Studies. Hebrew University of Jerusalem*, (invited by Marcelo Dascal), Israel (March - May)
 * 1999 - Research Fellow at *Jesus College, Oxford University* (invited by David Cram), UK (March-June)
@@ -112,7 +112,7 @@ PPhD and Sabbatical Fellowships
 * 2014 - Research Fellow, *Dipartimento di Ingegneria dell'Innovazione and Dipartimeno di Studi Umanistici, Lecce University* (invited by Giovanni Scarafille), Italy (May)
 * 2019 - Guest Professor, *Centro Studi sulla Natura, l’Umano e l’Unità del Pensiero, Accademia Vivarium novum*, (invited by Luciano Boi), Roma, Italy (October – Novembre)
 
-**Short-Term Fellowships**
+Short-Term Fellowships
 * 1997 - *Institut Universitaire Kurt Bosch* (funded by Calouste Gulbenkian Foundation), Suisse, (September)
 * 2000 - *Edinburg University* (funded by CFCUL), UK (September)
 * 2000 - *Zentrum für Überfakultäre Forschung, Vienna University* (invited by Elisabeth Nemeth) Austria (May)
