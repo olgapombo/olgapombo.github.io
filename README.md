@@ -20,6 +20,11 @@ hugo server -D
 The site is built and deployed using [GitHub Actions](https://github.com/features/actions) workflow.
 The workflow is defined in the [hugo.yml](.github/workflows/hugo.yml) file.
 
+Once a commit is pushed to `main`, the [Build-And-Deploy](.github/workflows/hugo.yml) workflow runs and publishes the generated Hugo site to:
+
+- [https://olgapombo.github.io/](https://olgapombo.github.io/)
+- [https://www.olgapombo.com/](https://www.olgapombo.com/)
+
 ## Image optimization
 
 The repository includes a Python command-line tool that scans `static/`, converts
