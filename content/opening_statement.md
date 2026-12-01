@@ -7,7 +7,7 @@ description: "Opening statement by Olga Pombo, philosopher and Professor of Phil
 
 ## Opening statement 
 
-This webpage continues and further develops an earlier webpage, formerly hosted on the FCUL server until my retirement, and now available only in the archive.pt [here](https://arquivo.pt/wayback/20261118153943/https:/webpages.ciencias.ulisboa.pt/~ommartins/). 
+This webpage continues and further develops an earlier webpage, formerly hosted on the server of the Faculty of Sciences of the University of Lisbon until my retirement, and now available only in the archive.pt [here](https://arquivo.pt/wayback/20261118153943/https:/webpages.ciencias.ulisboa.pt/~ommartins/). 
  
 It is also an ongoing effort to recover, preserve and make accessible the record of my intellectual and academic work: publications, research and teaching activities, conferences, lectures, projects, hypertexts, videos and even selected student works, supervised and carefully reviewed by me. 
 
