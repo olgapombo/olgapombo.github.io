@@ -47,4 +47,6 @@ Maria do Rosário Pombo, **Dentro de mim so há Marão**, Lisboa, 2016.
 > **Cartas à tia Adeliza** - um episódio indelével que revela quem era a minha mãe (tenho que arranjar coragem para o deixar aqui descrito).
 
 
+
+
 ***"Diz-se que o luto, com o seu trabalho progressivo, apaga lentamente a dor. Eu não podia nem posso acreditar nisso, porque, para mim, o Tempo eliminou a emoção da perda (não choro), é tudo. Quanto ao resto, tudo permaneceu imóvel. Porque aquilo que eu perdi não é uma Figura (a Mãe), mas um ser; e não um ser, mas uma qualidade (uma alma): não a indispensável, mas a insubstituível. Eu podia viver sem a Mãe (todos nós podemos, mais cedo ou mais tarde); mas a vida que me restava seria infalivelmente e até ao fim inqualificável (sem qualidade)."***  Roland Barthes, *A Câmara Clara*
