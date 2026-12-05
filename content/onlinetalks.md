@@ -272,10 +272,10 @@ description: "Conferences, public lectures, debates, book presentations, and onl
 * **Homens ou cidadãos**, invited speaker at the "Conference Philosophy and Human rights” put forward by the Portuguese Association of Philosophy Teachers (APF), Museu Monográfico de Conimbriga, Conimbriga, 9 March 2019.
 * **Interdisciplinaridade e Cultura Integral**, invited speaker at the series of conferencies put forward by the "Associação Bento Jesus Caraça", Biblioteca Municipal Palácio Galveias, Lisbon, 18 January 2024.
 * **Filosofia na Biblioteca (Philosophy at the Library)**, First cycle of public conferences organized by the “Biblioteca Espaço Cultural Cinema Europa”, Lisboa (January 2024 - June 2024)  
->> **Sobre o conceito de Biblioteca** (On the concept of Library), 9 January 2024.
->> **Progressos e Regressos** (Progresses and returns),  5 March 2024. 
->> **O que é Pensar** (On thinking), 7 May 2024. 
->> **O que é a Filosofia** (On Philosophy), 7 June 2024. 
+* >> **Sobre o conceito de Biblioteca** (On the concept of Library), 9 January 2024.
+* >> **Progressos e Regressos** (Progresses and returns),  5 March 2024. 
+* >> **O que é Pensar** (On thinking), 7 May 2024. 
+* >> **O que é a Filosofia** (On Philosophy), 7 June 2024. 
 * **Filosofia na Biblioteca (Philosophy at the Library)**, Second cycle of public conferences organized by the “Biblioteca Espaço Cultural Cinema Europa”, Lisboa (October 2024 - Junho 2025)
 * >> **O Protágoras" (IV aC) de Platão. Filosofia, Razão, Virtude e Democracia** (Plato’s Protagoras (IV aC).  Philosophy, Reason, Virtue and Democracy), 1 October 2024.
 * >> **O Discurso do Método (1637) de Descartes. Filosofia, Ciência, Metafisica e Vontade** (Descartes' Discourse on Method (1637). Philosophy, Science, Metaphysics and Will), 5 November 2024.
