@@ -381,7 +381,7 @@ Pombo, Olga (2004) **Utopia at XX century. From Black Utopia to the Disappearanc
 
 ### <a name="Preprints-and-working-papers"></a>Preprints and working papers 
 
-###### This section gathers working papers and conference papers. Many of these ongoing manuscripts have circulated among colleagues but none has been formally published. 
+###### Many of these ongoing manuscripts have circulated among colleagues but none has been formally published. 
  
 * *Cartographies of knowledge and contemporary challenges* 
 * *Mapas disciplinares e cartografias do saber*/ Disciplinary Maps and Cartographies of Knowledge 
@@ -404,7 +404,8 @@ Pombo, Olga (2004) **Utopia at XX century. From Black Utopia to the Disappearanc
 * *Towards a cartography of the concept of creation in science and art*
 * *Creation in science and art. Comparative examples*
 * *Science and art. Variations upon a common ground* 
-* *Ciencia e arte. Afinidades admiráveis e diferenças sublimes*/ Science and art: admirable affinities and sublime differences 
+* *Ciencia e arte. Afinidades admiráveis e diferenças sublimes*/ Science and art: admirable affinities and sublime differences
+* *E se a morte não fosse a ultima verdade?* / And, what if death was not the last truth? 
 
 
 
