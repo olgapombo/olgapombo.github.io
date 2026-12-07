@@ -4,6 +4,8 @@ draft: false
 ---
 
 
+## **Estranhos objectos que são os livros**
+
 *"Estranhos objectos esses, **os livros** que os homens fazem! Nem artefactos orientados para a sobrevivência, como o machado, o arado, o arco e a flecha, ou para a comodidade, como as cadeiras estufadas, os automóveis, as torradeiras eléctricas. Nem objectos enigmaticamente resistentes a toda a finalidade, pertencentes a essa categoria fundamental de entidades inúteis (artísticas) de que gostamos tanto de nos rodear. Ou simplesmente contemplar*.
 >
 *Talvez que, no interior da incomensurável quantidade de artefactos que os homens fabricam, os livros sejam porventura os mais extravagantes*.
@@ -41,7 +43,6 @@ Decidida a seguir caminho académico, apresentei-me depois a um concurso de Assi
 Depois, ao longo da vida, em paralelo com a actividade docente, continuei a trabalhar sobre Leibniz de forma quase subterrânea. Participei em colóquios; fiz algumas das conferencias para que fui convidada; dediquei a Leibniz a única sabática a que tive direito nos trinta e três anos em que fui professora da FCUL; publiquei diversos estudos que reuni num livro publicado em 2010, [Palavra e Esplendor do Mundo. Estudos sobre Leibniz](https://olgapombo.github.io/pdf-text/esplendor-livro.pdf), Lisboa: Fim de Século.
 
 Quer dizer, o meu primeiro livro sobre Leibniz que não encontrou lugar na instituição encontrou lugar no mundo; e o autor que a instituição me fez quase abandonar continuou a acompanhar-me como minha paixão marginal, quase secreta.
-
 
 
 
@@ -93,8 +94,8 @@ Amá-lo porque com ele nos sentimos em casa
 Tal é o "Protágoras", de Platão
 
 
-## **Os livros que não escrevi**
 
+## **Os livros que não escrevi**
                 
 Tem razão Georges Steiner quando diz: "Um livro não escrito é mais do que um vazio". No meu caso, os livros que não escrevi pertencem a duas categorias muito diferentes. Indico-os aqui, não para lamentar o que ficou por fazer, mas para dar lugar àquilo que, não tendo chegado a ser livro, também faz parte da minha vida.
 
