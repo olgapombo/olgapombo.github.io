@@ -197,8 +197,8 @@ ISBN: 978-65-80103-02-7
 
 
 ### <a name="Articles"></a>Articles
-  
-1. Pombo, Olga (2026), E se a morte não fosse a última verdade?/ And, what if death was not the ultimate truth?
+
+1. Pombo, Olga et alii (2026), **"Human Intelligence and Artificial Intelligence"**, *Aion. Journal of Philosophy and Science*, nº 4 (forthcoming).
 2. Pombo, Olga et alii (2025), [**“On imagination. Editorial”**](https://journals.ku.edu/aion/article/view/24799/22086), *Aion. Journal of Philosophy and Science*, nº 2, pp. 1-3.
 3. Pombo, Olga (2024), [**"Science et École chez Bachelard.  Discontinuité et Nouveauté"**](https://mimesisjournals.com/ojs/index.php/bachelardstudies/article/view/4961/3842), *Bachelard Studies / Études Bachelardiennes / Studi Bachelardiani*, nº 1-2, pp. 77-91. ISSN: 2724-5470, ISBN: 9791222317328, 
 DOI: [10.7413/2724-5470100](https://doi.org/10.7413/2724-5470100).
