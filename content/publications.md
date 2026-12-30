@@ -287,7 +287,7 @@ see also [here](../static/pdf-text/OP_prefacio_barros_veloso.PDF)
 * Pombo, Olga (2019) **[A Bioarte de Isa Duarte Ribeiro](../static/pdf-text/2_Bioarte_Isa.pdf)**, (per)cursos exhibition by Isa Duarte Ribeiro, Mora: Casa da Cultura (see also [here](https://www.researchgate.net/publication/338476516_A_Bioarte_de_Isa_Duarte_Ribeiro_BioArt_of_Isa_Duarte_Ribeiro))
 * Pombo, Olga (2004) **From Thomas More to Rousseau**, Islands of Utopia exhibition, Lisboa: Livraria Ler Devagar.
 * Pombo, Olga (2004) **Utopia at XIX century. Utopian Socialism. The Hope in the Future City**, Islands of Utopia exhibition, Lisboa: Livraria Ler Devagar.
-Pombo, Olga (2004) **Utopia at XX century. From Black Utopia to the Disappearance of the Borders of the Idea of Utopia**, Islands of Utopia exhibition, Lisboa: Livraria Ler Devagar.
+* Pombo, Olga (2004) **Utopia at XX century. From Black Utopia to the Disappearance of the Borders of the Idea of Utopia**, Islands of Utopia exhibition, Lisboa: Livraria Ler Devagar.
 * Pombo, Olga (2003) [**Enciclopédia, Hipertexto e Condição Humana**](../static/pdf-text/OP_room_text_rodrigo_vilhena.pdf), A Condição Humana exhibition by Rodrigo Vilhena, Lisboa.
 * Pombo, Olga (1996) **Nenhum Vento**, Olhares Soltos exhibition by Paulo Nabais, Lisboa: Arquivo Fotográfico da Câmara Municipal de Lisboa.
 
