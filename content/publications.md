@@ -406,7 +406,7 @@ Pombo, Olga (2004) **Utopia at XX century. From Black Utopia to the Disappearanc
 * *Creation in science and art. Comparative examples*
 * *Science and art. Variations upon a common ground* 
 * *Ciencia e arte. Afinidades admiráveis e diferenças sublimes*/ Science and art: admirable affinities and sublime differences
-* [*E se a morte não fosse a última verdade?*](../static/pdf-text/OP_ultima_verdade_final.pdf)/ And, what if death was not the ultimate truth? 
+* [*E se a morte não fosse a última verdade?*](../static/pdf-text/OP_ultima_verdade_final.pdf)/ And, what if death was not the ultimate truth?, in [**Azorean Torpor**](https://azoreantorpor.wordpress.com/2026/12/29/e-se-a-morte-nao-fosse-a-ultima-verdade/), 29. 12. 2026
 
 
 
