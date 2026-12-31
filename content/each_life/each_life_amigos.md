@@ -45,7 +45,7 @@ A minha mãe desempenhava um papel central. Era ela que recebia os nossos amigos
        style="height: 500px; object-fit: cover;">
 </div>
 
-Mais tarde, tive novos amigos. Como sempre acontece, cada etapa da vida, fica marcada por novos encontros, pessoas que nos foram mais ou menos próximas, amizades umas fortuitas e algumas profundas. 
+O numero dos amigos alargou-se. Para além dos dirigentes associativos, alguns dos quais vieram a ter um importante destino politico, como Jorge Sampaio, recordo o grupo de estudantes que veio de Coimbra, expulsos ou perseguidos na sequencia da crise de 1961 e quase todos já desaparecidos: Zeca Afonso, Buda, Brederode dos Santos, Joao Carvalho, Rui Abreu, Tomé Medeiros (com quem vim a casar em 1965)  Mais tarde, tive novos amigos. Como sempre acontece, cada etapa da vida, fica marcada por novos encontros, pessoas que nos foram mais ou menos próximas, amizades umas fortuitas e algumas profundas. 
 
 Entre os **colegas da Faculdade de Letras**, onde me inscrevi em 1964, recordo com muita saudade a Leonor Martins Pereira que desapareceu subitamente, arrancada no auge da sua vida. Estudávamos juntas, nos cafes da cidade. Recordo tambem outros colegas2, como Jaime Gama, Barata Moura, Carlos Silva, Helena Neves, e outros de quem ainda hoje sou amiga como o Jorge Mölder e a Filomena, já então inseparáveis, e a Ana Carita. 
 
