@@ -55,7 +55,7 @@ Na filosofia propriamente dita, tive dois bons professores: Jorge Borges de Mace
 
 A minha formação em filosofia começa depois de sair da faculdade. Como professora do liceu (a partir de 1970), aprendi muita filosofia para a poder ensinar e enquanto a ensinava. 
 
-Depois, na "Sociedade Portuguesa de Filosofia" em cuja constituição participei em 1977, conheci o [João Lopes Alves](https://cfcul.mcmlxxvi.net/equipa/jalves.php) de quem fiquei muito amiga, mas também a filomena molder, a [Ana Figueiredo](https://cfcul.mcmlxxvi.net/equipa/afigueiredo.php) e a [Zaza Carneiro de Moura](https://www.facebook.com/zaza.carneirodemoura/), 
+Depois, na "Sociedade Portuguesa de Filosofia" em cuja constituição em 1977 participei, era então Presidente Barahona Fernandes, tive a experiencia de estudar filosofia num seminário entre iguais, todos amigos da sabedoria que sabem não possuir, todos dando-se o direito de pensar livremente, sem obedecer a uma qualquer autoridade ou ordem ou vinda de cima. Foi aí que conheci o [João Lopes Alves](https://cfcul.mcmlxxvi.net/equipa/jalves.php) de quem fiquei muito amiga, mas também a [Filomena Mölder](https://pt.wikipedia.org/wiki/Maria_Filomena_Molder), a [Ana Figueiredo](https://cfcul.mcmlxxvi.net/equipa/afigueiredo.php) e a [Zaza Carneiro de Moura](https://www.facebook.com/zaza.carneirodemoura/), 
 
 ..................................
 ..................................
